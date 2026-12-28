@@ -97,3 +97,7 @@ Leave out the tweet to start an interactive session.
 - About 36% of test tweets are misclassified (4,479 of 12,284).
 - Accuracy drops from 0.807 on training data to 0.635 on the test set, so the model does not generalize as well as its training score suggests.
 - The percentages shown in the app come from the model's decision scores. They are not calibrated probabilities.
+
+## Author
+
+[chen-nyy](https://github.com/chen-nyy)
