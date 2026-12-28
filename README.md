@@ -67,11 +67,14 @@ The sentiment task from [TweetEval](https://huggingface.co/datasets/cardiffnlp/t
 ├── Sentiment-Analysis.ipynb   # Full analysis, training and evaluation
 ├── ml_cli/
 │   ├── app.py                 # Command-line app
-│   └── preprocessing.py       # Tweet cleaning and tokenization
+│   ├── preprocessing.py       # Tweet cleaning and tokenization
+│   └── sentiment_model.joblib # Trained model
 └── requirements.txt
 ```
 
 ## How to run
+
+### Set up
 
 You need Python 3.13. These commands are for Windows PowerShell.
 
@@ -82,15 +85,20 @@ py -3.13 -m venv .venv313
 .\.venv313\Scripts\python.exe -m pip install -r requirements.txt
 ```
 
-Open `Sentiment-Analysis.ipynb`, select the `.venv313` kernel and run all the cells. This trains the model and saves it as `ml_cli/sentiment_model.joblib`. The tuning step fits over 1,000 models, so it can take a while.
+### Try the app
 
-Then try the app from the project folder:
+The trained model is included, so you don't need to run the notebook first. Download the language data once, then run the app from the project folder:
 
 ```powershell
+.\.venv313\Scripts\python.exe -m nltk.downloader wordnet omw-1.4 averaged_perceptron_tagger_eng
 .\.venv313\Scripts\python.exe ml_cli\app.py "I am so happy about this!"
 ```
 
 Leave out the tweet to start an interactive session.
+
+### Train it yourself
+
+Open `Sentiment-Analysis.ipynb`, select the `.venv313` kernel and run all the cells. This replaces the included model. The tuning step fits over 1,000 models, so it can take a while.
 
 ## Limitations
 

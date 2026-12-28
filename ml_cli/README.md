@@ -10,7 +10,13 @@ The notebook defines tweet cleanup and tokenization inline for training. `prepro
 
 ## Prepare the model
 
-Run `Sentiment-Analysis.ipynb` with the project `.venv313` kernel through Section 8.5, after the final refit. The export cell writes `sentiment_model.joblib` here. The CLI requires scikit-learn, joblib, Emoji, and NLTK in that environment.
+The trained model is included, so you can use the CLI without running the notebook. It requires scikit-learn, joblib, Emoji, and NLTK in the `.venv313` environment. Download the NLTK data once:
+
+```powershell
+.\.venv313\Scripts\python.exe -m nltk.downloader wordnet omw-1.4 averaged_perceptron_tagger_eng
+```
+
+To train the model again, run `Sentiment-Analysis.ipynb` with the project `.venv313` kernel through Section 8.5, after the final refit. The export cell replaces `sentiment_model.joblib`.
 
 ## Use it
 
