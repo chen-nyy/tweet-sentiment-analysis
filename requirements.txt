@@ -1,0 +1,20 @@
+# Python 3.13
+# Notebook kernel
+ipykernel==7.4.0
+ipywidgets==8.1.9
+
+# Data and plots
+datasets==5.2.0
+pandas==3.1.2
+numpy==2.5.5
+matplotlib==3.11.2
+seaborn==0.13.2
+wordcloud==1.9.6
+
+# Text processing and models
+emoji==2.16.0
+nltk==3.10.4
+# Kept below 1.10, which deprecates the LogisticRegression C parameter used in the notebook
+scikit-learn==1.9.1
+gensim==4.4.0
+joblib==1.6.0
